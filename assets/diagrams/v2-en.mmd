@@ -1,0 +1,22 @@
+flowchart TB
+  Q["Question"]:::store --> N["Are all four conditions<br/>of the direct path met?"]:::step
+  subgraph D["Direct: $0.26"]
+    X["Whole document"]:::step
+  end
+  subgraph S["Normal: $3.83"]
+    direction TB
+    C["150 semantic,<br/>150 keyword"]:::step --> F["Second merge: best 75"]:::step
+    F --> R["Reranker reads about 99"]:::model
+    O["Short documents,<br/>product codes: about 24"]:::step --> R
+    R --> T["Best 20"]:::step
+    B["Passages with the<br/>document number"]:::step --> T
+  end
+  N -->|yes| D
+  N -->|no| S
+  D --> A["Haiku writes the answer"]:::model
+  S --> A
+
+  classDef store fill:#f4f3ef,stroke:#8a8780,color:#1c1c1a
+  classDef step fill:#ffffff,stroke:#234e86,color:#1c1c1a
+  classDef model fill:#eef3f9,stroke:#234e86,color:#1c1c1a,stroke-width:2px
+  classDef bad fill:#fbf1e7,stroke:#c2701c,color:#1c1c1a

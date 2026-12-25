@@ -1,0 +1,21 @@
+flowchart TB
+  subgraph P["On the delivery note"]
+    direction LR
+    L["Delivered by | Received by"]:::step --- N["Martín Marín Sanz | Laura Peña Lozano"]:::step
+  end
+  P --> C1
+  P --> C2
+  subgraph C1["Passage 1"]
+    A["… Delivered by  Received by"]:::bad
+  end
+  subgraph C2["Passage 2"]
+    B["Martín Marín Sanz Laura Peña Lozano …"]:::bad
+  end
+  C2 --> I["My check: the name is intact"]:::step
+  C1 --> M["Haiku: who received it is not stated"]:::model
+  C2 --> M
+
+  classDef store fill:#f4f3ef,stroke:#8a8780,color:#1c1c1a
+  classDef step fill:#ffffff,stroke:#234e86,color:#1c1c1a
+  classDef model fill:#eef3f9,stroke:#234e86,color:#1c1c1a,stroke-width:2px
+  classDef bad fill:#fbf1e7,stroke:#c2701c,color:#1c1c1a

@@ -1,0 +1,24 @@
+flowchart TB
+  subgraph L["Dos listas ordenadas"]
+    direction LR
+    M["por significado, 150"]:::step
+    W["por palabras, 150"]:::step
+    M ~~~ W
+  end
+  subgraph F1["Primera fusión: documentos"]
+    direction TB
+    A1["Los 50 primeros de cada lista"]:::step --> A2["Diez mejores documentos"]:::step --> A3["Los cortos entran completos"]:::step
+  end
+  subgraph F2["Segunda fusión: fragmentos"]
+    direction TB
+    B1["Los 150 de cada lista"]:::step --> B2["Quedan los 75 mejores"]:::step
+  end
+  L --> F1
+  L --> F2
+  F1 --> R["Reranker"]:::model
+  F2 --> R
+
+  classDef store fill:#f4f3ef,stroke:#8a8780,color:#1c1c1a
+  classDef step fill:#ffffff,stroke:#234e86,color:#1c1c1a
+  classDef model fill:#eef3f9,stroke:#234e86,color:#1c1c1a,stroke-width:2px
+  classDef bad fill:#fbf1e7,stroke:#c2701c,color:#1c1c1a

@@ -1,0 +1,24 @@
+flowchart TB
+  subgraph L["Two ranked lists"]
+    direction LR
+    M["semantic, 150"]:::step
+    W["keyword, 150"]:::step
+    M ~~~ W
+  end
+  subgraph F1["First merge: documents"]
+    direction TB
+    A1["Top 50 of each list"]:::step --> A2["Ten best documents"]:::step --> A3["Short ones enter in full"]:::step
+  end
+  subgraph F2["Second merge: passages"]
+    direction TB
+    B1["All 150 of each list"]:::step --> B2["Best 75 stay"]:::step
+  end
+  L --> F1
+  L --> F2
+  F1 --> R["Reranker"]:::model
+  F2 --> R
+
+  classDef store fill:#f4f3ef,stroke:#8a8780,color:#1c1c1a
+  classDef step fill:#ffffff,stroke:#234e86,color:#1c1c1a
+  classDef model fill:#eef3f9,stroke:#234e86,color:#1c1c1a,stroke-width:2px
+  classDef bad fill:#fbf1e7,stroke:#c2701c,color:#1c1c1a

@@ -1,0 +1,22 @@
+flowchart TB
+  Q["Вопрос"]:::store --> N["Выполнены все четыре<br/>условия прямого пути?"]:::step
+  subgraph D["Прямой: 0,26 $"]
+    X["Документ целиком"]:::step
+  end
+  subgraph S["Обычный: 3,83 $"]
+    direction TB
+    C["150 по смыслу,<br/>150 по словам"]:::step --> F["Второе слияние: 75 лучших"]:::step
+    F --> R["Реранкер читает около 99"]:::model
+    O["Короткие документы,<br/>коды товаров: около 24"]:::step --> R
+    R --> T["20 лучших"]:::step
+    B["Фрагменты с точным<br/>номером документа"]:::step --> T
+  end
+  N -->|да| D
+  N -->|нет| S
+  D --> A["Haiku пишет ответ"]:::model
+  S --> A
+
+  classDef store fill:#f4f3ef,stroke:#8a8780,color:#1c1c1a
+  classDef step fill:#ffffff,stroke:#234e86,color:#1c1c1a
+  classDef model fill:#eef3f9,stroke:#234e86,color:#1c1c1a,stroke-width:2px
+  classDef bad fill:#fbf1e7,stroke:#c2701c,color:#1c1c1a

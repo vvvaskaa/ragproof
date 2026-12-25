@@ -1,0 +1,19 @@
+flowchart LR
+  A["Ответ"]:::store
+  subgraph J["Проверяет Sonnet 5.6"]
+    direction TB
+    V["Верно ли значение?"]:::model
+    C["Есть ли каждое<br/>утверждение в тексте?"]:::model
+  end
+  K["Эталон<br/>и документ"]:::store --> V
+  T["Ровно тот текст,<br/>который получила Haiku"]:::store --> C
+  A --> V
+  A --> C
+  V --> O["Обе проверки<br/>пройдены успешно?"]:::step
+  C --> O
+  O -->|нет| H["Ответ читают отдельно,<br/>рядом с документом"]:::bad
+
+  classDef store fill:#f4f3ef,stroke:#8a8780,color:#1c1c1a
+  classDef step fill:#ffffff,stroke:#234e86,color:#1c1c1a
+  classDef model fill:#eef3f9,stroke:#234e86,color:#1c1c1a,stroke-width:2px
+  classDef bad fill:#fbf1e7,stroke:#c2701c,color:#1c1c1a

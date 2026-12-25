@@ -1,0 +1,9 @@
+flowchart TB
+  Q["Вопрос"]:::store --> N["1. назван ровно один номер документа<br/>2. не назван товар из справочника<br/>3. номер есть только в одном документе<br/>4. в документе не больше 20 фрагментов"]:::step
+  N -->|все четыре, 26 %| D["Документ целиком"]:::step --> A["Haiku"]:::model
+  N -->|не все, 74 %| S["Поиск и реранкер"]:::step --> A
+
+  classDef store fill:#f4f3ef,stroke:#8a8780,color:#1c1c1a
+  classDef step fill:#ffffff,stroke:#234e86,color:#1c1c1a
+  classDef model fill:#eef3f9,stroke:#234e86,color:#1c1c1a,stroke-width:2px
+  classDef bad fill:#fbf1e7,stroke:#c2701c,color:#1c1c1a

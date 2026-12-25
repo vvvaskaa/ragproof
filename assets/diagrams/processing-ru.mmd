@@ -1,0 +1,20 @@
+flowchart TB
+  subgraph A["Один раз на документ"]
+    direction LR
+    F["PDF, письмо, DOCX,<br/>таблица"]:::store --> X["Текст и строки<br/>таблиц"]:::step --> C["До 400 токенов,<br/>без перекрытия"]:::step --> H["Шапка из отличительных<br/>слов документа"]:::step
+  end
+  subgraph B["PostgreSQL"]
+    direction LR
+    V[("Векторы")]:::store
+    W[("Слова")]:::store
+    N[("Номера документов")]:::store
+    V ~~~ W ~~~ N
+  end
+  A --> E["Модель эмбеддингов<br/>считает векторы"]:::model
+  E -->|"векторы"| B
+  A -->|"слова и номера"| B
+
+  classDef store fill:#f4f3ef,stroke:#8a8780,color:#1c1c1a
+  classDef step fill:#ffffff,stroke:#234e86,color:#1c1c1a
+  classDef model fill:#eef3f9,stroke:#234e86,color:#1c1c1a,stroke-width:2px
+  classDef bad fill:#fbf1e7,stroke:#c2701c,color:#1c1c1a

@@ -1,0 +1,57 @@
+{
+ "ladder": {
+  "en": "For how many of the 1,200 tuning questions the right passage was among the first eight",
+  "es": "En cuántas de las 1200 preguntas de ajuste el fragmento correcto estaba entre los ocho primeros",
+  "ru": "У скольких из 1 200 настроечных вопросов нужный фрагмент оказался среди первых восьми"
+ },
+ "rejected": {
+  "en": "How many fewer of the 1,200 questions the search handles after each replacement",
+  "es": "Cuántas preguntas menos, de 1200, resuelve la búsqueda tras cada cambio",
+  "ru": "На сколько вопросов из 1 200 меньше находит поиск после каждой замены"
+ },
+ "topk": {
+  "en": "For how many of the 1,200 questions the right passage reaches Haiku",
+  "es": "En cuántas de las 1200 preguntas el fragmento correcto llega a Haiku",
+  "ru": "У скольких из 1 200 вопросов нужный фрагмент доходит до Haiku"
+ },
+ "latency": {
+  "en": "How many seconds a complete answer took, first version, 200 questions",
+  "es": "Cuántos segundos tardaba la respuesta completa, primera versión, 200 preguntas",
+  "ru": "Через сколько секунд приходил готовый ответ, первая версия, 200 вопросов"
+ },
+ "cost": {
+  "en": "What 1,000 questions cost, US dollars",
+  "es": "Cuánto cuestan 1000 preguntas, en dólares",
+  "ru": "Во сколько обходится 1 000 вопросов, доллары"
+ },
+ "merge": {
+  "en": "How many passages to leave for the reranker: the fewer, the cheaper it is, but the more questions are lost",
+  "es": "Cuántos fragmentos dejar al reranker: cuantos menos, más barato sale, pero más preguntas se pierden",
+  "ru": "Сколько фрагментов оставить реранкеру: чем их меньше, тем он дешевле, но тем больше вопросов теряется"
+ },
+ "steps": {
+  "en": "How 2,591 correct answers out of 2,600 turned into 2,544",
+  "es": "Cómo 2591 respuestas correctas de 2600 se convirtieron en 2544",
+  "ru": "Как 2 591 верный ответ из 2 600 превратился в 2 544"
+ },
+ "kinds": {
+  "en": "Share of answers that were not fully correct, by kind of document, per cent",
+  "es": "Proporción de respuestas que no fueron del todo correctas, por tipo de documento, en porcentaje",
+  "ru": "Доля ответов, которые не были полностью верными, по видам документов, проценты"
+ },
+ "causes": {
+  "en": "At which stage the 42 failures happened and what the employee would have received",
+  "es": "En qué etapa se produjeron los 42 fallos y qué habría recibido el empleado",
+  "ru": "На каком этапе случились 42 неудачи и что получил бы сотрудник"
+ },
+ "note": {
+  "en": "Delivery note ALB-2021-000531. The answer to the question is the name under “Received by”",
+  "es": "Albarán ALB-2021-000531. «Delivered by» significa «entregado por» y «Received by», «recibido por». La respuesta es el nombre que está bajo estas últimas palabras",
+  "ru": "Накладная ALB-2021-000531. «Delivered by» значит «сдал», «Received by» — «получил». Ответ на вопрос — имя под вторыми словами"
+ },
+ "note_cut": {
+  "en": "Where the boundary between the passages ran on the delivery note",
+  "es": "Por dónde pasó en el albarán el corte entre los fragmentos",
+  "ru": "Где на накладной прошла граница фрагментов"
+ }
+}

@@ -1,0 +1,7 @@
+flowchart TB
+  Q["Question"]:::store --> S["Search finds<br/>similar<br/>passages"]:::step --> R["Reranker picks<br/>the best 20"]:::model --> H["Haiku reads them<br/>and writes"]:::model --> A["Answer"]:::store
+
+  classDef store fill:#f4f3ef,stroke:#8a8780,color:#1c1c1a
+  classDef step fill:#ffffff,stroke:#234e86,color:#1c1c1a
+  classDef model fill:#eef3f9,stroke:#234e86,color:#1c1c1a,stroke-width:2px
+  classDef bad fill:#fbf1e7,stroke:#c2701c,color:#1c1c1a

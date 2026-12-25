@@ -1,0 +1,1370 @@
+{
+ "baseline": {
+  "outcomes": {
+   "n": 2600,
+   "fully_correct": 2344,
+   "correct_refusal": 200,
+   "correct_inexact_detail": 14,
+   "correct_with_doubt": 18,
+   "false_refusal": 23,
+   "wrong": 1,
+   "full": 2544,
+   "full_pct": 97.85
+  },
+  "strict": {
+   "k": 2544,
+   "n": 2600,
+   "pct": 97.85,
+   "wilson": [
+    97.21,
+    98.34
+   ]
+  },
+  "strict_answerable": {
+   "k": 2344,
+   "n": 2400,
+   "pct": 97.67,
+   "wilson": [
+    96.98,
+    98.2
+   ]
+  },
+  "core_answerable": {
+   "k": 2376,
+   "n": 2400,
+   "pct": 99.0,
+   "wilson": [
+    98.52,
+    99.33
+   ]
+  },
+  "core_all": {
+   "k": 2576,
+   "n": 2600,
+   "pct": 99.08,
+   "wilson": [
+    98.63,
+    99.38
+   ]
+  },
+  "refusal_correct": {
+   "k": 200,
+   "n": 200,
+   "pct": 100.0,
+   "wilson": [
+    98.12,
+    100.0
+   ]
+  },
+  "false_refusals": {
+   "k": 23,
+   "n": 2400,
+   "pct": 0.96,
+   "wilson": [
+    0.64,
+    1.43
+   ]
+  },
+  "wrong_affirmative": {
+   "k": 1,
+   "n": 2400,
+   "pct": 0.04,
+   "wilson": [
+    0.01,
+    0.24
+   ]
+  },
+  "claim_not_found": {
+   "k": 22,
+   "n": 2600,
+   "pct": 0.85,
+   "wilson": [
+    0.56,
+    1.28
+   ]
+  },
+  "claim_not_found_by_outcome": {
+   "correct_inexact_detail": 10,
+   "false_refusal": 5,
+   "fully_correct": 2,
+   "correct_with_doubt": 4,
+   "correct_refusal": 1
+  },
+  "recall_before_rerank_normal": {
+   "k": 1732,
+   "n": 1735,
+   "pct": 99.83,
+   "wilson": [
+    99.49,
+    99.94
+   ]
+  },
+  "recall_after_rerank_normal": {
+   "k": 1725,
+   "n": 1735,
+   "pct": 99.42,
+   "wilson": [
+    98.94,
+    99.69
+   ]
+  },
+  "direct_value_present": {
+   "k": 665,
+   "n": 665,
+   "pct": 100.0,
+   "wilson": [
+    99.43,
+    100.0
+   ]
+  },
+  "value_in_context_all": {
+   "k": 2390,
+   "n": 2400,
+   "pct": 99.58,
+   "wilson": [
+    99.23,
+    99.77
+   ]
+  },
+  "by_path": {
+   "direct": {
+    "n": 668,
+    "fully_correct": 656,
+    "correct_refusal": 3,
+    "correct_inexact_detail": 3,
+    "correct_with_doubt": 0,
+    "false_refusal": 6,
+    "wrong": 0,
+    "full": 659,
+    "full_pct": 98.65
+   },
+   "normal": {
+    "n": 1932,
+    "fully_correct": 1688,
+    "correct_refusal": 197,
+    "correct_inexact_detail": 11,
+    "correct_with_doubt": 18,
+    "false_refusal": 17,
+    "wrong": 1,
+    "full": 1885,
+    "full_pct": 97.57
+   }
+  },
+  "by_path_answerable": {
+   "direct": {
+    "n": 665,
+    "fully_correct": 656,
+    "correct_refusal": 0,
+    "correct_inexact_detail": 3,
+    "correct_with_doubt": 0,
+    "false_refusal": 6,
+    "wrong": 0,
+    "full": 656,
+    "full_pct": 98.65
+   },
+   "normal": {
+    "n": 1735,
+    "fully_correct": 1688,
+    "correct_refusal": 0,
+    "correct_inexact_detail": 11,
+    "correct_with_doubt": 18,
+    "false_refusal": 17,
+    "wrong": 1,
+    "full": 1688,
+    "full_pct": 97.29
+   }
+  },
+  "by_set": {
+   "tuning": {
+    "n": 1300,
+    "fully_correct": 1171,
+    "correct_refusal": 100,
+    "correct_inexact_detail": 9,
+    "correct_with_doubt": 8,
+    "false_refusal": 11,
+    "wrong": 1,
+    "full": 1271,
+    "full_pct": 97.77
+   },
+   "new": {
+    "n": 1300,
+    "fully_correct": 1173,
+    "correct_refusal": 100,
+    "correct_inexact_detail": 5,
+    "correct_with_doubt": 10,
+    "false_refusal": 12,
+    "wrong": 0,
+    "full": 1273,
+    "full_pct": 97.92
+   }
+  },
+  "by_fresh": {
+   "asked_again": {
+    "n": 313,
+    "fully_correct": 278,
+    "correct_refusal": 29,
+    "correct_inexact_detail": 1,
+    "correct_with_doubt": 3,
+    "false_refusal": 2,
+    "wrong": 0,
+    "full": 307,
+    "full_pct": 98.08
+   },
+   "carried_over": {
+    "n": 2287,
+    "fully_correct": 2066,
+    "correct_refusal": 171,
+    "correct_inexact_detail": 13,
+    "correct_with_doubt": 15,
+    "false_refusal": 21,
+    "wrong": 1,
+    "full": 2237,
+    "full_pct": 97.81
+   }
+  },
+  "by_kind": {
+   "catalog": {
+    "n": 314,
+    "fully_correct": 286,
+    "correct_refusal": 20,
+    "correct_inexact_detail": 3,
+    "correct_with_doubt": 0,
+    "false_refusal": 5,
+    "wrong": 0,
+    "full": 306,
+    "full_pct": 97.45
+   },
+   "contract": {
+    "n": 339,
+    "fully_correct": 287,
+    "correct_refusal": 45,
+    "correct_inexact_detail": 1,
+    "correct_with_doubt": 3,
+    "false_refusal": 3,
+    "wrong": 0,
+    "full": 332,
+    "full_pct": 97.94
+   },
+   "delivery_note": {
+    "n": 246,
+    "fully_correct": 217,
+    "correct_refusal": 18,
+    "correct_inexact_detail": 2,
+    "correct_with_doubt": 1,
+    "false_refusal": 7,
+    "wrong": 1,
+    "full": 235,
+    "full_pct": 95.53
+   },
+   "email": {
+    "n": 328,
+    "fully_correct": 272,
+    "correct_refusal": 34,
+    "correct_inexact_detail": 5,
+    "correct_with_doubt": 14,
+    "false_refusal": 3,
+    "wrong": 0,
+    "full": 306,
+    "full_pct": 93.29
+   },
+   "faq": {
+    "n": 11,
+    "fully_correct": 11,
+    "correct_refusal": 0,
+    "correct_inexact_detail": 0,
+    "correct_with_doubt": 0,
+    "false_refusal": 0,
+    "wrong": 0,
+    "full": 11,
+    "full_pct": 100.0
+   },
+   "invoice": {
+    "n": 243,
+    "fully_correct": 223,
+    "correct_refusal": 19,
+    "correct_inexact_detail": 0,
+    "correct_with_doubt": 0,
+    "false_refusal": 1,
+    "wrong": 0,
+    "full": 242,
+    "full_pct": 99.59
+   },
+   "minutes": {
+    "n": 270,
+    "fully_correct": 248,
+    "correct_refusal": 21,
+    "correct_inexact_detail": 1,
+    "correct_with_doubt": 0,
+    "false_refusal": 0,
+    "wrong": 0,
+    "full": 269,
+    "full_pct": 99.63
+   },
+   "policy": {
+    "n": 98,
+    "fully_correct": 97,
+    "correct_refusal": 0,
+    "correct_inexact_detail": 0,
+    "correct_with_doubt": 0,
+    "false_refusal": 1,
+    "wrong": 0,
+    "full": 97,
+    "full_pct": 98.98
+   },
+   "price_list": {
+    "n": 302,
+    "fully_correct": 284,
+    "correct_refusal": 16,
+    "correct_inexact_detail": 0,
+    "correct_with_doubt": 0,
+    "false_refusal": 2,
+    "wrong": 0,
+    "full": 300,
+    "full_pct": 99.34
+   },
+   "stock": {
+    "n": 130,
+    "fully_correct": 120,
+    "correct_refusal": 9,
+    "correct_inexact_detail": 0,
+    "correct_with_doubt": 0,
+    "false_refusal": 1,
+    "wrong": 0,
+    "full": 129,
+    "full_pct": 99.23
+   },
+   "support_ticket": {
+    "n": 303,
+    "fully_correct": 284,
+    "correct_refusal": 18,
+    "correct_inexact_detail": 1,
+    "correct_with_doubt": 0,
+    "false_refusal": 0,
+    "wrong": 0,
+    "full": 302,
+    "full_pct": 99.67
+   },
+   "terms": {
+    "n": 16,
+    "fully_correct": 15,
+    "correct_refusal": 0,
+    "correct_inexact_detail": 1,
+    "correct_with_doubt": 0,
+    "false_refusal": 0,
+    "wrong": 0,
+    "full": 15,
+    "full_pct": 93.75
+   }
+  },
+  "by_lang": {
+   "es-es": {
+    "n": 800,
+    "fully_correct": 777,
+    "correct_refusal": 0,
+    "correct_inexact_detail": 7,
+    "correct_with_doubt": 8,
+    "false_refusal": 7,
+    "wrong": 1,
+    "full": 777,
+    "full_pct": 97.12
+   },
+   "es-en": {
+    "n": 400,
+    "fully_correct": 384,
+    "correct_refusal": 0,
+    "correct_inexact_detail": 1,
+    "correct_with_doubt": 2,
+    "false_refusal": 13,
+    "wrong": 0,
+    "full": 384,
+    "full_pct": 96.0
+   },
+   "es-mix": {
+    "n": 200,
+    "fully_correct": 198,
+    "correct_refusal": 0,
+    "correct_inexact_detail": 1,
+    "correct_with_doubt": 1,
+    "false_refusal": 0,
+    "wrong": 0,
+    "full": 198,
+    "full_pct": 99.0
+   },
+   "en-es": {
+    "n": 400,
+    "fully_correct": 394,
+    "correct_refusal": 0,
+    "correct_inexact_detail": 3,
+    "correct_with_doubt": 2,
+    "false_refusal": 1,
+    "wrong": 0,
+    "full": 394,
+    "full_pct": 98.5
+   },
+   "en-en": {
+    "n": 400,
+    "fully_correct": 394,
+    "correct_refusal": 0,
+    "correct_inexact_detail": 2,
+    "correct_with_doubt": 2,
+    "false_refusal": 2,
+    "wrong": 0,
+    "full": 394,
+    "full_pct": 98.5
+   },
+   "en-mix": {
+    "n": 200,
+    "fully_correct": 197,
+    "correct_refusal": 0,
+    "correct_inexact_detail": 0,
+    "correct_with_doubt": 3,
+    "false_refusal": 0,
+    "wrong": 0,
+    "full": 197,
+    "full_pct": 98.5
+   }
+  },
+  "causes": {
+   "chunking": {
+    "n": 28,
+    "correct_with_doubt": 16,
+    "false_refusal": 12,
+    "wrong": 0,
+    "header": 3,
+    "splitting": 25,
+    "both_parts": {
+     "delivery_note": 8,
+     "email": 6,
+     "invoice": 1
+    }
+   },
+   "retrieval": {
+    "n": 10,
+    "correct_with_doubt": 0,
+    "false_refusal": 10,
+    "wrong": 0
+   },
+   "model": {
+    "n": 4,
+    "correct_with_doubt": 2,
+    "false_refusal": 1,
+    "wrong": 1
+   }
+  },
+  "causes_by_kind": {
+   "chunking": {
+    "contract": 3,
+    "delivery_note": 8,
+    "email": 16,
+    "invoice": 1
+   },
+   "retrieval": {
+    "catalog": 5,
+    "contract": 2,
+    "policy": 1,
+    "price_list": 2
+   },
+   "model": {
+    "contract": 1,
+    "delivery_note": 1,
+    "email": 1,
+    "stock": 1
+   }
+  },
+  "ci_cluster_template": {
+   "clusters": 234,
+   "ci": [
+    96.98,
+    98.56
+   ]
+  },
+  "ci_cluster_document": {
+   "clusters": 1689,
+   "ci": [
+    97.28,
+    98.38
+   ]
+  },
+  "ci_cluster_fact": {
+   "clusters": 32,
+   "ci": [
+    96.47,
+    98.81
+   ]
+  },
+  "fail_templates": [
+   [
+    "client.quote",
+    9
+   ],
+   [
+    "delivery.received_by",
+    8
+   ],
+   [
+    "product.origin",
+    6
+   ],
+   [
+    "product.supply_gap",
+    5
+   ],
+   [
+    "product.price",
+    4
+   ],
+   [
+    "client.quote_valid_until",
+    4
+   ],
+   [
+    "client.payment_days",
+    3
+   ],
+   [
+    "contract.penalty_pct",
+    3
+   ],
+   [
+    "delivery.driver",
+    3
+   ],
+   [
+    "department.notice:audit",
+    2
+   ],
+   [
+    "client.discount_pct",
+    1
+   ],
+   [
+    "department.notice:closure",
+    1
+   ]
+  ]
+ },
+ "history": {
+  "v1_first_pass_got": 2556,
+  "v1_first_pass_strict": 2496,
+  "v1_final_got": 2591,
+  "v1_final_strict": 2552,
+  "v1_sources": {
+   "0.68.3": 1014,
+   "0.76": 206,
+   "0.78": 77,
+   "0.80": 3,
+   "0.68.4": 1001,
+   "0.76.1": 208,
+   "0.78.1": 91
+  },
+  "v1_old_instruction": 2015,
+  "v1_new_instruction": 585,
+  "v1_failed_first": 44,
+  "v1_failed_then_got": 38,
+  "v1_got_then_lost": 3,
+  "v1_reasked_got_before": 541,
+  "v2_got_judge": 2578,
+  "v2_got": 2579,
+  "v2_strict": 2545,
+  "same_instruction": {
+   "n": 585,
+   "v1": 576,
+   "v2": 575,
+   "v1_strict": 556,
+   "v2_strict": 556
+  },
+  "other_instruction": {
+   "n": 2015,
+   "v1": 2015,
+   "v2": 2003
+  },
+  "lost": [
+   "RM01-70000-0145",
+   "RM01-70000-0258",
+   "RM01-70000-0286",
+   "RM01-70000-0301",
+   "RM01-70000-0308",
+   "RM01-70000-0371",
+   "RM01-70000-1102",
+   "RM01-70001-0155",
+   "RM01-70001-0249",
+   "RM01-70001-0364",
+   "RM01-70001-0369",
+   "RM01-70001-0394",
+   "RM01-70001-0407",
+   "RM01-70001-0469",
+   "RM01-70001-1044",
+   "RM01-70001-1103"
+  ],
+  "back": [
+   "RM01-70000-1011",
+   "RM01-70001-0510",
+   "RM01-70001-0554"
+  ],
+  "steps": [
+   [
+    "v1_published",
+    2591
+   ],
+   [
+    "strict_definition",
+    2552
+   ],
+   [
+    "v2_same_judge",
+    2545
+   ],
+   [
+    "new_judge",
+    2526
+   ],
+   [
+    "questions_fixed",
+    2544
+   ]
+  ],
+  "mcnemar_p": 0.0044,
+  "mcnemar_p_with_accepted": 0.0075,
+  "fixed_questions": {
+   "complaint": 84,
+   "unit_price": 82,
+   "stock": 52,
+   "same_name": 51,
+   "penalty": 23,
+   "delivery_day": 12,
+   "other": 9
+  }
+ },
+ "search": {
+  "questions": 1200,
+  "questions_by_kind": {
+   "catalog": 140,
+   "contract": 140,
+   "delivery_note": 108,
+   "email": 140,
+   "faq": 11,
+   "invoice": 107,
+   "minutes": 138,
+   "policy": 69,
+   "price_list": 137,
+   "stock": 58,
+   "support_ticket": 136,
+   "terms": 16
+  },
+  "ladder": [
+   {
+    "run": "0.6.1",
+    "step": "meaning_only",
+    "found8": 281,
+    "by_kind": {
+     "catalog": 28,
+     "contract": 5,
+     "delivery_note": 0,
+     "email": 52,
+     "faq": 4,
+     "invoice": 11,
+     "minutes": 57,
+     "policy": 47,
+     "price_list": 50,
+     "stock": 19,
+     "support_ticket": 3,
+     "terms": 5
+    }
+   },
+   {
+    "run": "0.13.1",
+    "step": "plus_words",
+    "found8": 432,
+    "by_kind": {
+     "catalog": 35,
+     "contract": 5,
+     "delivery_note": 19,
+     "email": 77,
+     "faq": 4,
+     "invoice": 45,
+     "minutes": 46,
+     "policy": 45,
+     "price_list": 64,
+     "stock": 12,
+     "support_ticket": 70,
+     "terms": 10
+    }
+   },
+   {
+    "run": "0.16.1",
+    "step": "plus_number",
+    "found8": 584,
+    "by_kind": {
+     "catalog": 35,
+     "contract": 5,
+     "delivery_note": 74,
+     "email": 92,
+     "faq": 4,
+     "invoice": 91,
+     "minutes": 46,
+     "policy": 45,
+     "price_list": 64,
+     "stock": 12,
+     "support_ticket": 106,
+     "terms": 10
+    }
+   },
+   {
+    "run": "0.17.1",
+    "step": "plus_header",
+    "found8": 767,
+    "by_kind": {
+     "catalog": 37,
+     "contract": 61,
+     "delivery_note": 108,
+     "email": 89,
+     "faq": 8,
+     "invoice": 107,
+     "minutes": 80,
+     "policy": 53,
+     "price_list": 66,
+     "stock": 10,
+     "support_ticket": 136,
+     "terms": 12
+    }
+   },
+   {
+    "run": "0.18.1",
+    "step": "voyage",
+    "found8": 930,
+    "by_kind": {
+     "catalog": 54,
+     "contract": 104,
+     "delivery_note": 108,
+     "email": 111,
+     "faq": 9,
+     "invoice": 107,
+     "minutes": 100,
+     "policy": 63,
+     "price_list": 90,
+     "stock": 33,
+     "support_ticket": 136,
+     "terms": 15
+    }
+   },
+   {
+    "run": "0.21.1",
+    "step": "rerank_50",
+    "found8": 1125,
+    "by_kind": {
+     "catalog": 107,
+     "contract": 120,
+     "delivery_note": 108,
+     "email": 130,
+     "faq": 11,
+     "invoice": 107,
+     "minutes": 138,
+     "policy": 68,
+     "price_list": 128,
+     "stock": 56,
+     "support_ticket": 136,
+     "terms": 16
+    }
+   },
+   {
+    "run": "0.23.1",
+    "step": "no_cut",
+    "found8": 1146,
+    "by_kind": {
+     "catalog": 111,
+     "contract": 130,
+     "delivery_note": 108,
+     "email": 133,
+     "faq": 11,
+     "invoice": 107,
+     "minutes": 138,
+     "policy": 68,
+     "price_list": 130,
+     "stock": 58,
+     "support_ticket": 136,
+     "terms": 16
+    }
+   },
+   {
+    "run": "0.24.1",
+    "step": "meaning_150",
+    "found8": 1170,
+    "by_kind": {
+     "catalog": 123,
+     "contract": 135,
+     "delivery_note": 108,
+     "email": 134,
+     "faq": 11,
+     "invoice": 107,
+     "minutes": 138,
+     "policy": 69,
+     "price_list": 135,
+     "stock": 58,
+     "support_ticket": 136,
+     "terms": 16
+    }
+   },
+   {
+    "run": "0.26.1",
+    "step": "words_150",
+    "found8": 1175,
+    "by_kind": {
+     "catalog": 125,
+     "contract": 138,
+     "delivery_note": 108,
+     "email": 134,
+     "faq": 11,
+     "invoice": 107,
+     "minutes": 138,
+     "policy": 69,
+     "price_list": 135,
+     "stock": 58,
+     "support_ticket": 136,
+     "terms": 16
+    }
+   },
+   {
+    "run": "0.27.1",
+    "step": "short_docs",
+    "found8": 1181,
+    "by_kind": {
+     "catalog": 125,
+     "contract": 138,
+     "delivery_note": 108,
+     "email": 140,
+     "faq": 11,
+     "invoice": 107,
+     "minutes": 138,
+     "policy": 69,
+     "price_list": 135,
+     "stock": 58,
+     "support_ticket": 136,
+     "terms": 16
+    }
+   }
+  ],
+  "paths": {
+   "words_ts_rank": 157,
+   "words_bm25": 411,
+   "words_bm25_no_stop": 468,
+   "meaning_qwen": 281,
+   "meaning_bm25": 395,
+   "wording_fix": {
+    "before": 1168,
+    "after": 1181,
+    "rewritten": 62
+   }
+  },
+  "alternatives": {
+   "haiku_context_3paths": 897,
+   "header_3paths": 930,
+   "haiku_context_rerank50": 1097,
+   "header_rerank50": 1125,
+   "haiku_context_full": 1161,
+   "header_full": 1181,
+   "both_3paths": 950,
+   "hybrid_full": 1179,
+   "lite_rerank50": 1118,
+   "lite_full": 1161,
+   "context4_full": 1173,
+   "context4_no_header_3paths": 920,
+   "context4_3paths": 933,
+   "t800_full": 1175,
+   "t200_full": 1176,
+   "translate_full": 1181,
+   "meaning_100": 1179,
+   "meaning_50": 1170,
+   "words_100": 1180,
+   "words_50": 1177,
+   "voyage_lite_old": 886,
+   "voyage_4_old": 922,
+   "voyage_large_old": 922
+  },
+  "kinds_hit50_start": {
+   "catalog": 51,
+   "contract": 6,
+   "delivery_note": 0,
+   "email": 67,
+   "faq": 45,
+   "invoice": 22,
+   "minutes": 70,
+   "policy": 80,
+   "price_list": 70,
+   "stock": 66,
+   "support_ticket": 6,
+   "terms": 50
+  },
+  "topk": {
+   "rerank-3": {
+    "5": 1174,
+    "8": 1181,
+    "10": 1183,
+    "12": 1186,
+    "15": 1188,
+    "20": 1191
+   },
+   "rerank-3-lite": {
+    "5": 1156,
+    "8": 1161,
+    "10": 1168,
+    "12": 1171,
+    "15": 1176,
+    "20": 1182
+   }
+  },
+  "topk_tokens": {
+   "5": 2125,
+   "8": 3392,
+   "10": 4240,
+   "12": 5091,
+   "15": 6364,
+   "20": 8499
+  },
+  "rerank_price_1000": {
+   "rerank-3": 6.07,
+   "rerank-3-lite": 2.43
+  },
+  "catalogue_channel_found20": 1193,
+  "new_questions_found20": 1189,
+  "new_questions_before_catalogue_channel": 1188
+ },
+ "v2_options": {
+  "s150-w150": {
+   "run": "0.81",
+   "usd": 6.167,
+   "candidates": 274.6,
+   "loss_tuning": 0,
+   "loss_new": 0,
+   "v20_tuning": 1196,
+   "v20_new": 1196
+  },
+  "s150-w50": {
+   "run": "0.81",
+   "usd": 4.381,
+   "candidates": 196.0,
+   "loss_tuning": 2,
+   "loss_new": 2,
+   "v20_tuning": 1194,
+   "v20_new": 1194
+  },
+  "s150-w100": {
+   "run": "0.81",
+   "usd": 5.229,
+   "candidates": 233.5,
+   "loss_tuning": 0,
+   "loss_new": 0,
+   "v20_tuning": 1196,
+   "v20_new": 1196
+  },
+  "s150-w75": {
+   "run": "0.81",
+   "usd": 4.786,
+   "candidates": 214.0,
+   "loss_tuning": 1,
+   "loss_new": 2,
+   "v20_tuning": 1195,
+   "v20_new": 1194
+  },
+  "s100-w150": {
+   "run": "0.81",
+   "usd": 5.236,
+   "candidates": 232.7,
+   "loss_tuning": 0,
+   "loss_new": 1,
+   "v20_tuning": 1196,
+   "v20_new": 1195
+  },
+  "s100-w100": {
+   "run": "0.81",
+   "usd": 4.243,
+   "candidates": 189.3,
+   "loss_tuning": 0,
+   "loss_new": 1,
+   "v20_tuning": 1196,
+   "v20_new": 1195
+  },
+  "s75-w75": {
+   "run": "0.81",
+   "usd": 3.29,
+   "candidates": 146.9,
+   "loss_tuning": 2,
+   "loss_new": 3,
+   "v20_tuning": 1194,
+   "v20_new": 1193
+  },
+  "s50-w50": {
+   "run": "0.81",
+   "usd": 2.356,
+   "candidates": 105.3,
+   "loss_tuning": 6,
+   "loss_new": 4,
+   "v20_tuning": 1190,
+   "v20_new": 1192
+  },
+  "s30-w30": {
+   "run": "0.81",
+   "usd": 1.658,
+   "candidates": 73.7,
+   "loss_tuning": 8,
+   "loss_new": 5,
+   "v20_tuning": 1189,
+   "v20_new": 1192
+  },
+  "s20-w20": {
+   "run": "0.81",
+   "usd": 1.332,
+   "candidates": 59.0,
+   "loss_tuning": 12,
+   "loss_new": 6,
+   "v20_tuning": 1186,
+   "v20_new": 1189
+  },
+  "rrf2-300-control": {
+   "run": "0.82",
+   "usd": 6.167,
+   "candidates": 274.6,
+   "loss_tuning": 0,
+   "loss_new": 0,
+   "v20_tuning": 1196,
+   "v20_new": 1196
+  },
+  "rrf2-50": {
+   "run": "0.82",
+   "usd": 1.64,
+   "candidates": 72.3,
+   "loss_tuning": 7,
+   "loss_new": 4,
+   "v20_tuning": 1191,
+   "v20_new": 1192
+  },
+  "rrf2-200": {
+   "run": "0.82",
+   "usd": 4.841,
+   "candidates": 214.7,
+   "loss_tuning": 0,
+   "loss_new": 1,
+   "v20_tuning": 1196,
+   "v20_new": 1195
+  },
+  "rrf2-150": {
+   "run": "0.82",
+   "usd": 3.755,
+   "candidates": 166.6,
+   "loss_tuning": 1,
+   "loss_new": 3,
+   "v20_tuning": 1195,
+   "v20_new": 1193
+  },
+  "rrf2-100": {
+   "run": "0.82",
+   "usd": 2.68,
+   "candidates": 118.9,
+   "loss_tuning": 3,
+   "loss_new": 3,
+   "v20_tuning": 1193,
+   "v20_new": 1193
+  },
+  "rrf2-75": {
+   "run": "0.82",
+   "usd": 2.156,
+   "candidates": 95.4,
+   "loss_tuning": 3,
+   "loss_new": 3,
+   "v20_tuning": 1193,
+   "v20_new": 1193
+  },
+  "rrf2-40": {
+   "run": "0.82",
+   "usd": 1.44,
+   "candidates": 63.4,
+   "loss_tuning": 13,
+   "loss_new": 10,
+   "v20_tuning": 1184,
+   "v20_new": 1184
+  },
+  "rrf2-30": {
+   "run": "0.82",
+   "usd": 1.246,
+   "candidates": 54.7,
+   "loss_tuning": 23,
+   "loss_new": 16,
+   "v20_tuning": 1174,
+   "v20_new": 1178
+  },
+  "rrf2-20": {
+   "run": "0.82",
+   "usd": 1.068,
+   "candidates": 46.7,
+   "loss_tuning": 27,
+   "loss_new": 20,
+   "v20_tuning": 1170,
+   "v20_new": 1173
+  },
+  "no-reranker": {
+   "run": "0.83",
+   "usd": 0.0,
+   "candidates": 274.6,
+   "loss_tuning": 79,
+   "loss_new": 90,
+   "v20_tuning": 1122,
+   "v20_new": 1110
+  },
+  "direct-path": {
+   "run": "0.85",
+   "usd": 4.602,
+   "candidates": 200.3,
+   "loss_tuning": 0,
+   "loss_new": 0,
+   "v20_tuning": 1196,
+   "v20_new": 1196
+  },
+  "rrf2-75-direct": {
+   "run": "0.86",
+   "usd": 1.707,
+   "candidates": 73.7,
+   "loss_tuning": 3,
+   "loss_new": 3,
+   "v20_tuning": 1193,
+   "v20_new": 1193
+  }
+ },
+ "time_v1": {
+  "n": 200,
+  "total_p50": 3584,
+  "total_p95": 5520,
+  "total_max": 8223,
+  "parts_p50": {
+   "embedding": 191,
+   "database": 149,
+   "reranker": 558,
+   "answer": 2496
+  },
+  "hist_500ms": {
+   "1500": 9,
+   "2000": 7,
+   "2500": 29,
+   "3000": 45,
+   "3500": 51,
+   "4000": 23,
+   "4500": 14,
+   "5000": 11,
+   "5500": 6,
+   "6000": 2,
+   "6500": 2,
+   "8000": 1
+  }
+ },
+ "speed": {
+  "v1": {
+   "n": 200,
+   "search": {
+    "p50": 347,
+    "p95": 725,
+    "max": 1308
+   },
+   "reranker": {
+    "p50": 558,
+    "p95": 1205,
+    "max": 1773
+   },
+   "answer": {
+    "p50": 2496,
+    "p95": 4595,
+    "max": 6089
+   },
+   "total": {
+    "p50": 3584,
+    "p95": 5520,
+    "max": 8223
+   }
+  },
+  "v2_all": {
+   "n": 200,
+   "search": {
+    "p50": 299,
+    "p95": 448,
+    "max": 1000
+   },
+   "reranker": {
+    "p50": 349,
+    "p95": 726,
+    "max": 1091
+   },
+   "answer": {
+    "p50": 1942,
+    "p95": 3432,
+    "max": 5040
+   },
+   "total": {
+    "p50": 2601,
+    "p95": 4248,
+    "max": 5764
+   }
+  },
+  "v2_normal": {
+   "n": 147,
+   "search": {
+    "p50": 310,
+    "p95": 697,
+    "max": 1000
+   },
+   "reranker": {
+    "p50": 349,
+    "p95": 726,
+    "max": 1091
+   },
+   "answer": {
+    "p50": 2142,
+    "p95": 3767,
+    "max": 5040
+   },
+   "total": {
+    "p50": 2888,
+    "p95": 4671,
+    "max": 5764
+   }
+  },
+  "v2_direct": {
+   "n": 53,
+   "search": {
+    "p50": 10,
+    "p95": 11,
+    "max": 12
+   },
+   "answer": {
+    "p50": 1076,
+    "p95": 2167,
+    "max": 2481
+   },
+   "total": {
+    "p50": 1086,
+    "p95": 2177,
+    "max": 2491
+   }
+  },
+  "v1_on_normal": {
+   "n": 147,
+   "search": {
+    "p50": 362,
+    "p95": 757,
+    "max": 1308
+   },
+   "reranker": {
+    "p50": 583,
+    "p95": 1202,
+    "max": 1773
+   },
+   "answer": {
+    "p50": 2650,
+    "p95": 4654,
+    "max": 6089
+   },
+   "total": {
+    "p50": 3781,
+    "p95": 5911,
+    "max": 8223
+   }
+  },
+  "v1_on_direct": {
+   "n": 53,
+   "search": {
+    "p50": 325,
+    "p95": 544,
+    "max": 718
+   },
+   "reranker": {
+    "p50": 515,
+    "p95": 1244,
+    "max": 1387
+   },
+   "answer": {
+    "p50": 2172,
+    "p95": 3074,
+    "max": 4210
+   },
+   "total": {
+    "p50": 3140,
+    "p95": 4017,
+    "max": 5024
+   }
+  },
+  "output_tokens_on_normal": {
+   "v1": 478,
+   "v2": 379
+  },
+  "passages_for_haiku": {
+   "differ_from_the_full_run": 30,
+   "needed_passage_there": 200
+  }
+ },
+ "money": {
+  "v2_all": {
+   "n": 2600,
+   "reranker": 1.71451,
+   "haiku": 1.19979,
+   "total": 2.9143,
+   "rerank_tokens_mean": 34290,
+   "in_tokens_mean": 10317,
+   "out_tokens_mean": 336,
+   "candidates_mean": 73.8
+  },
+  "v2_direct": {
+   "n": 668,
+   "reranker": 0.0,
+   "haiku": 0.25898,
+   "total": 0.25898,
+   "rerank_tokens_mean": 0,
+   "in_tokens_mean": 1766,
+   "out_tokens_mean": 165,
+   "candidates_mean": 0.0
+  },
+  "v2_normal": {
+   "n": 1932,
+   "reranker": 2.30731,
+   "haiku": 1.52508,
+   "total": 3.83239,
+   "rerank_tokens_mean": 46146,
+   "in_tokens_mean": 13273,
+   "out_tokens_mean": 396,
+   "candidates_mean": 99.4
+  },
+  "v1": {
+   "reranker": 6.167,
+   "haiku": 1.48826,
+   "total": 7.65526
+  },
+  "haiku_087": 1.202,
+  "per_1000_by_merge": {
+   "rrf2-300-control": 6.167,
+   "rrf2-50": 1.64,
+   "rrf2-200": 4.841,
+   "rrf2-150": 3.755,
+   "rrf2-100": 2.68,
+   "rrf2-75": 2.156,
+   "rrf2-40": 1.44,
+   "rrf2-30": 1.246,
+   "rrf2-20": 1.068,
+   "rrf2-75-direct": 1.707
+  }
+ },
+ "journal": {
+  "records": 211,
+  "readiness_checks": 53,
+  "about_experiments": 158,
+  "finished_runs": 140,
+  "side_calculations": 15,
+  "marked_failed": 3,
+  "questions_in_a_run": [
+   3,
+   2600
+  ],
+  "finished_by_topic": {
+   "mail": 3,
+   "answers": 41,
+   "cheaper": 7,
+   "search": 81,
+   "documents": 8
+  },
+  "search_settings_run_again": 13
+ }
+}
