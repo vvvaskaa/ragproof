@@ -88,6 +88,12 @@ for one specific fact and was composed by a program from a template. The system 
 judging its final version independently would take new ones. The cost is calculated from the volume of text and the price
 lists of December 2026. The report has a chapter on what this study does not prove.
 
+## What comes next
+
+The study is finished, but the work is not. I started by asking whether a system like this can be trusted, and ended
+up seeing where it loses answers and why. Most often that happens before the first question is asked. Now I know where
+to begin, and I am continuing to develop my own core, this time in a closed project.
+
 ## Author and licence
 
 [Vasilii Danilin](https://www.linkedin.com/in/vasilii-danilin-0970a72aa), AI Engineer. I came to this subject from the
